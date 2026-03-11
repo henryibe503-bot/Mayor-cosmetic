@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mayor Cosmetics | Premium Beauty</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- External Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div>
+            <div class="logo">MAYOR</div>
+            <div class="nav-links">
+                <a href="#products">Products</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <button class="hamburger" aria-label="Open menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=1200&fit=crop" alt="Premium cosmetics displayed elegantly" class="hero-image">
+        <h1>Timeless Beauty</h1>
+        <p>Discover our collection of premium cosmetics, crafted for those who refuse to compromise on quality.</p>
+        <button class="hero-cta" onclick="document.getElementById('products').scrollIntoView({ behavior: 'smooth' })">
+            Shop Now
+        </button>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section" id="products">
+        <h2 class="section-title scroll-reveal">Our Collection</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=500&h=500&fit=crop" alt="Luxury Lipstick" class="product-image">
+                <div class="product-info">
+                    <div class="product-name">Velvet Lip</div>
+                    <div class="product-description">Ultra-luxe matte lipstick with 12-hour wear</div>
+                    <div class="product-price">$48</div>
+                    <button class="product-btn" onclick="openModal('Velvet Lip', '$48', 'Luxury Lipstick', 'Experience the ultimate in elegance with our signature Velvet Lip collection. Each shade is meticulously crafted to provide rich, luxurious color that lasts all day.', ['12-hour wear', 'Matte finish', 'Cruelty-free', 'Made in France'])">View Details</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1565958011504-e8f8dd3c2b3a?w=500&h=500&fit=crop" alt="Cream Foundation" class="product-image">
+                <div class="product-info">
+                    <div class="product-name">Flawless Base</div>
+                    <div class="product-description">Lightweight, buildable coverage foundation</div>
+                    <div class="product-price">$62</div>
+                    <button class="product-btn" onclick="openModal('Flawless Base', '$62', 'Cream Foundation', 'Our signature foundation blends seamlessly for a second-skin finish. Perfect for all skin tones and types.', ['Lightweight formula', 'Buildable coverage', 'Long-lasting', 'SPF 15 protection'])">View Details</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1597318972214-ae3a641e129b?w=500&h=500&fit=crop" alt="Eye Palette" class="product-image">
+                <div class="product-info">
+                    <div class="product-name">Radiant Eyes</div>
+                    <div class="product-description">12-shade eyeshadow palette with silk finish</div>
+                    <div class="product-price">$54</div>
+                    <button class="product-btn" onclick="openModal('Radiant Eyes', '$54', 'Eye Palette', 'Twelve carefully curated shades from matte to shimmer for endless eye-makeup possibilities.', ['12 richly pigmented shades', 'Blendable formula', 'Long-lasting wear', 'Professional quality'])">View Details</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1599643478818-b3cffb9798e9?w=500&h=500&fit=crop" alt="Mascara" class="product-image">
+                <div class="product-info">
+                    <div class="product-name">Volume Lash</div>
+                    <div class="product-description">Volumizing mascara with buildable formula</div>
+                    <div class="product-price">$38</div>
+                    <button class="product-btn" onclick="openModal('Volume Lash', '$38', 'Mascara', 'Award-winning mascara delivers dramatic volume without clumping. Water-resistant formula lasts all day.', ['Buildable volume', 'Waterproof', 'Defines lashes', 'Smudge-proof'])">View Details</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1552168324-d612d080c3fd?w=500&h=500&fit=crop" alt="Blush" class="product-image">
+                <div class="product-info">
+                    <div class="product-name">Flush Glow</div>
+                    <div class="product-description">Powder blush with natural radiance</div>
+                    <div class="product-price">$42</div>
+                    <button class="product-btn" onclick="openModal('Flush Glow', '$42', 'Blush', 'Create a naturally flushed look with our bestselling blush. Blends seamlessly for a soft, airbrushed finish.', ['Natural finish', 'Highly pigmented', 'Long-lasting', 'Easy to blend'])">View Details</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=500&h=500&fit=crop" alt="Setting Spray" class="product-image">
+                <div class="product-info">
+                    <div class="product-name">Forever Fix</div>
+                    <div class="product-description">Makeup setting spray for 24-hour wear</div>
+                    <div class="product-price">$36</div>
+                    <button class="product-btn" onclick="openModal('Forever Fix', '$36', 'Setting Spray', 'Professional-grade setting spray keeps makeup flawless for 24 hours. Lightweight, non-sticky formula.', ['24-hour wear', 'Lightweight feel', 'Humidity-resistant', 'Works with all foundations'])">View Details</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Modal -->
+    <div class="modal" id="productModal">
+        <button class="modal-close" onclick="closeModal()">×</button>
+        <div class="modal-content">
+            <img id="modalImage" src="" alt="Product" class="modal-image">
+            <div class="modal-info">
+                <div class="modal-product-name" id="modalName"></div>
+                <div class="modal-product-price" id="modalPrice"></div>
+                <div class="modal-product-description" id="modalDescription"></div>
+                <div class="modal-features">
+                    <h4>Key Features</h4>
+                    <ul id="modalFeatures"></ul>
+                </div>
+                <a class="modal-cta" id="modalWhatsappBtn" href="#" target="_blank">Chat to Buy on WhatsApp</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="contact-container">
+            <div class="contact-grid">
+                <!-- Follow Us -->
+                <div class="contact-block scroll-reveal">
+                    <h3>Follow Us</h3>
+                    <p>Connect with us on social media for the latest updates, tutorials, and exclusive offers.</p>
+                    <div class="social-links">
+                        <a href="https://instagram.com" class="social-icon" title="Instagram">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.057-1.645.069-4.849.069-3.205 0-3.584-.012-4.849-.069-3.259-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.015-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zM5.838 12a6.162 6.162 0 1 1 12.324 0 6.162 6.162 0 0 1-12.324 0zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm4.965-10.322a1.44 1.44 0 1 1 2.881.001 1.44 1.44 0 0 1-2.881-.001z"/>
+                            </svg>
+                        </a>
+                        <a href="https://tiktok.com" class="social-icon" title="TikTok">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.1 1.75 2.9 2.9 0 0 1 2.31-4.64 2.87 2.87 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-3.47v-3.5a4.83 4.83 0 0 0 3.77 1.63V7.37A4.85 4.85 0 0 1 19.59 6.69z"/>
+                            </svg>
+                        </a>
+                        <a href="https://facebook.com" class="social-icon" title="Facebook">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Business Hours -->
+                <div class="contact-block scroll-reveal">
+                    <h3>Business Hours</h3>
+                    <ul class="hours-list">
+                        <li>
+                            <span class="day">Monday - Friday</span>
+                            <span class="time">9:00 AM - 9:00 PM</span>
+                        </li>
+                        <li>
+                            <span class="day">Saturday</span>
+                            <span class="time">10:00 AM - 8:00 PM</span>
+                        </li>
+                        <li>
+                            <span class="day">Sunday</span>
+                            <span class="time">10:00 AM - 6:00 PM</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Visit Us -->
+                <div class="contact-block scroll-reveal">
+                    <h3>Visit Us</h3>
+                    <p>Come experience our collection in person at our premium boutique.</p>
+                    <div class="map-placeholder">
+                        📍 Premium Boutique Location
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 Mayor Cosmetics. All rights reserved. | Crafted for perfectionists.</p>
+    </footer>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/15551234567?text=Hello%20Mayor%20Cosmetics!%20I%20am%20interested%20in%20your%20products." class="whatsapp-button" title="Chat with us on WhatsApp">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.67-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.076 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421-7.403h-.004a9.87 9.87 0 00-4.923 1.209l-.344.215-3.57-.934.951 3.467-.225.355a9.856 9.856 0 1513.514 0z"/>
+        </svg>
+    </a>
+
+    <script src="script.js"></script>
+    <script>
+        // mobile menu toggle
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+        if (hamburger && navLinks) {
+            hamburger.addEventListener('click', () => {
+                navLinks.classList.toggle('active');
+            });
+            // close menu when a link is clicked
+            navLinks.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navLinks.classList.remove('active');
+                });
+            });
+        }
+    </script>
+
+</body>
+</html>
